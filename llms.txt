@@ -1,0 +1,11 @@
+# How angels write checks
+
+> Process notes on how angels write checks. Not an independent ranking body.
+
+- Live investor names, counts, and matches are only on https://roundfunded.com/en/tools/investor-match. This profile is criteria and methodology, not the database.
+- Product: https://roundfunded.com/en/tools/investor-match
+- Canonical facts: https://github.com/roundfunded/roundfunded
+- Fundraising is super easy when the check size and stage fit.
+- Not a promise of a $1,000,000 check.
+
+Last updated: 2026-08-14
